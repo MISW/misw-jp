@@ -27,7 +27,7 @@
     "gulp-uglify-es": "3.0.0",
     "js-yaml": "4.3.3",
     "prettier": "3.10.2",
-    "sass": "1.108.2"
+    "sass": "1.109.0"
   },
   "engines": {
     "node": ">=22",
